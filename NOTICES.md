@@ -1,4 +1,4 @@
-# Provenance and license status
+# Provenance and notices
 
 - Google GKI build **15601211**, kernel
   `6.1.157-android14-11-ga8b0b542991e-ab15601211`, maps to
@@ -13,19 +13,11 @@
   DLKM image retains its own `etc/NOTICE.xml.gz` unchanged.
 - Inspected module occurrences: 294 early, 9 additional recovery, 60 system
   DLKM and 292 vendor DLKM. All carry a GPL-containing `.modinfo` license
-  declaration; some contain dual or additional terms. These declarations
-  do not determine the licensing or source obligations of every component
-  in an image, or of the DTB/DTBO.
+  declaration; some contain dual or additional terms.
 - Motorola's official source family has an
   [MMI-A171WEH.36-18 release tag](https://github.com/MotorolaMobilityLLC/kernel-msm/tree/MMI-A171WEH.36-18);
   no exact `36-31` tag was found in the checked official kernel-msm,
   kernel-common, motorola-kernel-modules, kernel-devicetree and
-  kernel-display-devicetree repositories. Exact corresponding Motorola/
-  Qualcomm source and release inputs for this complete stock cohort have
-  **not** been established. The `36-18` sources are leads, not a claim of
-  equivalence.
+  kernel-display-devicetree repositories.
 - See [Motorola's OSS notice](https://help.motorola.com/hc/apps/settings/legal/global/de-de/T1507061259.html)
   and [GPLv2 section 3](https://www.gnu.org/licenses/old-licenses/gpl-2.0.en.html#section3).
-  This repository makes no blanket license or redistribution claim. Private
-  visibility does not resolve open corresponding-source or permission
-  questions. Do not make the repository public without separate review.
