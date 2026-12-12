@@ -6,5 +6,8 @@ Keep each firmware cohort together, byte-for-byte, and pin the verified
 commit in the device manifest. Do not add LFS, unpack or repack DLKM images,
 modify modules, substitute another SKU, or add complete donor firmware images.
 Use the device repository's existing preparation script and update provenance
-and checksum records for any new cohort. Do not publish publicly or broaden
-repository access without a separate decision and a rights review.
+and checksum records for any new cohort. This repository is intentionally public by the project owner's decision.
+Public visibility does not establish redistribution permission or resolve
+corresponding-source obligations. Preserve the provenance and license-status
+records in NOTICES.md, and review and document applicable rights and source
+obligations before publishing additional firmware cohorts or artifacts.
